@@ -1,0 +1,14 @@
+{
+  "name": "boop",
+  "version": "1.0.0",
+  "description": "A simple soundboard CLI",
+  "main": "index.js",
+  "bin": {
+    "boop": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js applause"
+  },
+  "keywords": ["soundboard", "cli", "sounds"],
+  "license": "MIT"
+}
